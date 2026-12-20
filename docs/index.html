@@ -23,7 +23,8 @@
 <p class="tag">GOG.com 版の「Nox Archaist」を日本語で遊べるようにする、非公式のファンメイドMODです。
 人物の会話、看板や壁の文字、調べたときの説明、クエストの記録、品物・怪物・呪文の名前、メニューやキャラクター作成、戦いの知らせまで、ゲームの中の文章を日本語にしています。
 拡張の「Lord of Storms」にも対応しています。
-ゲームのフォルダにファイルを置くだけで日本語になり、外せば英語に戻ります。</p>
+ゲームのフォルダにファイルを置くだけで日本語になり、外せば英語に戻ります。
+Apple //e エミュレータ「Nox Archaist Companion」で遊ぶ人向けの日本語化も用意しています（<a href="#companion">下の節</a>）。</p>
 <p><a class="dl" href="https://github.com/higesho/nox-archaist-ja/releases/latest">ダウンロード（GitHub）</a></p>
 </section>
 
@@ -80,8 +81,60 @@ Windows 版は Apple II の上でそのまま動き、当時の画面と音で�
 <li>GOG.com 版と中身が違う <code>noxarchaist.exe</code> のときは、日本語化せずに英語のまま動きます。</li>
 </ul>
 
+<h2 id="companion">Nox Archaist Companion で遊ぶとき</h2>
+<p>Nox Archaist Companion（NAC）は、Nox Archaist を遊ぶための Apple //e エミュレータです。
+自動地図、会話ログ、キャラクターの能力の振り直しなど、冒険を助ける機能がついています。
+NAC 用の日本語化MODを入れると、ゲーム画面の文章が上の日本語化MODと同じ訳で日本語になり、NAC のメニューや各ウインドウ、会話ログも日本語になります。</p>
+<ul>
+<li>ゲーム画面の文章（会話、看板、調べたときの説明、メニュー、戦いの知らせなど）</li>
+<li>NAC の会話ログ</li>
+<li>NAC のメニュー、各ウインドウ（自動地図、改造、能力の振り直し、メモリ、HGR ビューア、画面効果の設定、テンプレート）、確認の窓、キーボードショートカットの一覧</li>
+<li>自動地図の地名、テンプレートの品物・呪文・人物の名前</li>
+</ul>
+<p><a class="dl" href="https://github.com/higesho/nox-archaist-ja/releases/tag/nac-v1.0">NAC 用のダウンロード（GitHub）</a></p>
+</div>
+
+<div class="shots">
+  <figure><img src="img/nac-title.png" alt="NAC で開いたタイトルのメニュー画面" loading="lazy"><figcaption>タイトル</figcaption></figure>
+  <figure><img src="img/nac-field.png" alt="NAC でワインマールの野を歩く画面と会話ログ" loading="lazy"><figcaption>ワインマールの野</figcaption></figure>
+  <figure><img src="img/nac-monster.png" alt="NAC で略奪者と戦う画面" loading="lazy"><figcaption>略奪者との戦い</figcaption></figure>
+  <figure><img src="img/nac-talk.png" alt="衛兵との会話が会話ログにも入る画面" loading="lazy"><figcaption>会話と会話ログ</figcaption></figure>
+  <figure><img src="img/nac-map.png" alt="ベイポートを映した自動地図のウインドウ" loading="lazy"><figcaption>自動地図</figcaption></figure>
+  <figure><img src="img/nac-menu.png" alt="エミュレータのメニューを開いた画面" loading="lazy"><figcaption>メニュー</figcaption></figure>
+  <figure><img src="img/nac-party.png" alt="キャラクターの能力と装備を表示したテンプレート" loading="lazy"><figcaption>キャラクター</figcaption></figure>
+</div>
+
+<div class="text">
+<h3>必要なもの</h3>
+<ul>
+<li>GOG.com 版「Nox Archaist」（ゲームの HDV ファイル。拡張「Lord of Storms」の有無はどちらでもかまいません）</li>
+<li><a href="https://github.com/hasseily/NoxArchaistCompanion/releases">Nox Archaist Companion 3.0.6</a></li>
+</ul>
+
+<h3>入れ方</h3>
+<ol>
+<li>ダウンロードした <code>NoxArchaistCompanion_JP.zip</code> の中身を、NAC のフォルダ（<code>nac.exe</code> があるフォルダ）にそのまま展開します。</li>
+<li><code>nac.exe</code> と同じ場所に <code>winmm.dll</code> と <code>NacJP</code> フォルダが増えれば完了です。元からあるファイルを上書きすることはありません。</li>
+<li>いつもどおり <code>nac.exe</code> を起動し、ゲームの HDV を開きます。</li>
+</ol>
+
+<h3>外し方</h3>
+<ul>
+<li>NAC のフォルダから <code>winmm.dll</code> と <code>NacJP</code> フォルダを消します。</li>
+</ul>
+
+<h3>遊ぶときの注意</h3>
+<ul>
+<li>ゲームのフォルダに入れる日本語化MODとは別のものです。NAC で遊ぶときは、NAC 用だけで日本語になります。</li>
+<li>日本語の字は、「表示」→「画面のフォントサイズ」が 16 px（最初の設定）のときに一番くっきり表示されます。</li>
+<li>プリセットの名前など、入力欄の文字は英語のままです。</li>
+<li>NAC の版が違うなどで日本語にできない所は、英語のまま動きます。</li>
+<li>NAC とゲームのファイルは書き換えません。</li>
+</ul>
+
 <h2>更新履歴</h2>
 <ul>
+<li>NAC 用 v1.0（2026-12-20）: 最初の版</li>
 <li>v1.0（2026-12-16）: 最初の版</li>
 </ul>
 
@@ -90,7 +143,8 @@ Windows 版は Apple II の上でそのまま動き、当時の画面と音で�
 
 <h2>クレジット</h2>
 <ul>
-<li>日本語の表示に東雲フォント（12ドット、パブリックドメイン）を使っています。</li>
+<li>日本語の表示に東雲フォント（12ドット・16ドット、パブリックドメイン）を使っています。</li>
+<li>Nox Archaist Companion は Rikkles の作品です。</li>
 <li>このMODの使用は自己責任でお願いします。</li>
 </ul>
 </div>
