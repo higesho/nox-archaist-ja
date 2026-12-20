@@ -17,6 +17,14 @@ GOG.com 版「Nox Archaist」（拡張「Lord of Storms」を含む）を日本�
 外すときは、`winmm.dll` と `NoxJP` フォルダを消せば英語版に戻ります。
 ゲームのファイルは書き換えません。配布物には原作のプログラムやデータは入っていません。
 
+## Nox Archaist Companion 用
+
+Apple //e エミュレータ「Nox Archaist Companion」3.0.6 で遊ぶ人向けの日本語化です。ゲーム画面の文章、会話ログ、NAC のメニューや各ウインドウが日本語になります。
+
+- ダウンロード: [リリース nac-v1.0](https://github.com/higesho/nox-archaist-ja/releases/tag/nac-v1.0) の `NoxArchaistCompanion_JP.zip`
+- 入れ方: zip の中身を NAC のフォルダ（`nac.exe` があるフォルダ）にそのまま展開します。`winmm.dll` と `NacJP` フォルダが増えれば完了です。
+- 外し方: `winmm.dll` と `NacJP` フォルダを消せば英語に戻ります。NAC とゲームのファイルは書き換えません。
+
 ## ご意見・誤訳の報告
 
 誤訳や不自然な訳に気づいたら、Issues で教えてください。
@@ -24,5 +32,6 @@ GOG.com 版「Nox Archaist」（拡張「Lord of Storms」を含む）を日本�
 ## クレジット・権利
 
 - 東雲フォント: パブリックドメインのフォントです。
+- Nox Archaist Companion は Rikkles の作品です。
 - Nox Archaist は 6502 Workshop, LLC の作品です。ゲームの画像・文章の権利は原作の権利者にあります。
 - `src/` の自作プログラムのソースは MIT ライセンスです（`LICENSE`）。
